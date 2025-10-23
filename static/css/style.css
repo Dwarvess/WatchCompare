@@ -1,0 +1,185 @@
+/* style.css */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.navbar {
+    background-color: #222;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+
+.nav-brand {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h3, p {
+    margin-top: 0;
+}
+
+.watch-list-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem; /* Kartlar arası boşluk */
+    margin-top: 1.5rem;
+}
+
+.watch-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    width: 250px;
+    padding: 1rem;
+    box-sizing: border-box; /* Padding'in genişliği etkilememesi için */
+    display: flex;
+    flex-direction: column;
+}
+
+.watch-image {
+    width: 100%;
+    height: 200px; /* Sabit yükseklik */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.watch-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Resmin orantısını bozmadan sığdır */
+}
+
+.compare-checkbox {
+    margin-top: auto; /* Checkbox'ı kartın en altına iter */
+    padding-top: 1rem;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+.compare-button-container {
+    text-align: right;
+    margin: 1.5rem 0;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+/* style.css dosyasının EN ALTINA ekleyin */
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.compare-table {
+    width: 100%;
+    border-collapse: collapse; /* Çizgileri birleştir */
+    margin-top: 1rem;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.compare-table th,
+.compare-table td {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    text-align: center;
+    vertical-align: top;
+}
+
+/* İlk sütun (Özellik başlıkları) */
+.compare-table tbody td:first-child {
+    text-align: left;
+    font-weight: bold;
+    background-color: #f9f9f9;
+}
+
+/* Saat başlıkları (Resimli) */
+.compare-header {
+    width: 200px; /* Sütun genişliğini sabitle */
+}
+
+.compare-header img {
+    max-width: 150px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 0.5rem auto;
+}
+
+.compare-header strong {
+    display: block;
+    font-size: 1.1rem;
+}
+/* style.css dosyasının EN ALTINA ekle */
+
+/* Karşılaştırma tablosunun başlığındaki (thead) 
+   ilk hücreyi (th:first-child) sola hizala */
+.compare-table thead th:first-child {
+    text-align: left;
+}
+/* style.css dosyasının EN ALTINA ekleyin */
+
+.search-form {
+    margin-bottom: 1.5rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.search-form input[type="text"] {
+    flex-grow: 1; /* Alanın çoğunu kapla */
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.clear-search {
+    background-color: #6c757d;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+.clear-search:hover {
+    background-color: #5a6268;
+}

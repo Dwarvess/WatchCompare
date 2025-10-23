@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block content %}
+    
+    <h1>Saat Karşılaştırması</h1>
+    
+    <a href="/" class="back-link">&larr; Geri Dön ve Yeni Seçim Yap</a>
+
+    {% if watches | length < 2 %}
+        <h2>Lütfen karşılaştırmak için en az 2 saat seçin.</h2>
+    
+    {% else %}
+        
+        <table class="compare-table">
+            
+            <thead>
+                <tr>
+                    <th>Özellik</th>
+                    {% for watch in watches %}
+                    <th class="compare-header">
+                        <img src="{{ url_for('static', filename=watch.image_file) }}" alt="{{ watch.brand }} {{ watch.model }}">
+                        <strong>{{ watch.brand }}</strong>
+                        <span>{{ watch.model }}</span>
+                    </th>
+                    {% endfor %}
+                </tr>
+            </thead>
+            
+            <tbody>
+                <tr>
+                    <td>Mekanizma</td>
+                    {% for watch in watches %}
+                        <td>{{ watch.mechanism }}</td>
+                    {% endfor %}
+                </tr>
+                <tr>
+                    <td>Kasa Çapı</td>
+                    {% for watch in watches %}
+                        <td>{{ watch.case_diameter_mm }} mm</td>
+                    {% endfor %}
+                </tr>
+                <tr>
+                    <td>Kasa Malzemesi</td>
+                    {% for watch in watches %}
+                        <td>{{ watch.case_material }}</td>
+                    {% endfor %}
+                </tr>
+                <tr>
+                    <td>Su Geçirmezlik</td>
+                    {% for watch in watches %}
+                        <td>{{ watch.water_resistance_m }} m</td>
+                    {% endfor %}
+                </tr>
+                <tr>
+                    <td>Cam Tipi</td>
+                    {% for watch in watches %}
+                        <td>{{ watch.glass_type }}</td>
+                    {% endfor %}
+                </tr>
+                <tr>
+                    <td>Model Kodu</td>
+                    {% for watch in watches %}
+                        <td>{{ watch.model_code }}</td>
+                    {% endfor %}
+                </tr>
+            </tbody>
+        </table>
+    
+    {% endif %}
+{% endblock %}

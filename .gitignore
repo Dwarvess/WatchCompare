@@ -1,0 +1,17 @@
+# Sanal ortam
+venv/
+*.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Veritabanı dosyası (Asla GitHub'a yüklenmemeli)
+*.db
+*.db-journal
+
+# VS Code ayarları
+.vscode/
+
+# İndirdiğimiz resimler (Eğer varsa)
+ static/images/

@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+    
+    <h1>Tüm Saatler</h1>
+
+    <form action="/" method="GET" class="search-form">
+        <input type="text" name="search_query" placeholder="Marka veya model ara..." value="{{ search_term | default('', true) }}">
+        <button type="submit">Ara</button>
+        {% if search_term %}
+            <a href="/" class="clear-search">Temizle</a>
+        {% endif %}
+    </form>
+
+    <p>Karşılaştırmak istediğiniz saatleri seçin (en az 2) ve butona basın.</p>
+    
+    <form action="/compare" method="GET">
+        
+        <div class="compare-button-container">
+            <button type="submit">Seçilenleri Karşılaştır</button>
+        </div>
+
+        <div class="watch-list-container">
+            {% for watch in watches %}
+            <div class="watch-card">
+                
+                <div class="watch-image">
+                    <img src="{{ url_for('static', filename=watch.image_file) }}" alt="{{ watch.brand }} {{ watch.model }}">
+                </div>
+                
+                <h3>{{ watch.brand }}</h3>
+                <p>{{ watch.model }}</p>
+                <p><strong>Mekanizma:</strong> {{ watch.mechanism }}</p>
+                <p><strong>Kasa Çapı:</strong> {{ watch.case_diameter_mm }} mm</p>
+                <p><strong>Cam:</strong> {{ watch.glass_type }}</p>
+                
+                <div class="compare-checkbox">
+                    <input type="checkbox" name="compare_id" value="{{ watch.id }}">
+                    <label>Seç</label>
+                </div>
+            </div>
+            {% endfor %}
+
+            {% if not watches %}
+                <p>Aramanızla eşleşen bir saat bulunamadı.</p>
+            {% endif %}
+        </div>
+
+        <div class="compare-button-container">
+            <button type="submit">Seçilenleri Karşılaştır</button>
+        </div>
+    </form>
+{% endblock %}

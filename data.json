@@ -1,0 +1,112 @@
+[
+  {
+    "brand": "Seiko",
+    "model": "5 Sports (SKX Serisi)",
+    "model_code": "SRPD55K1",
+    "mechanism": "Otomatik",
+    "case_diameter_mm": 42,
+    "case_material": "Paslanmaz Çelik",
+    "water_resistance_m": 100,
+    "glass_type": "Hardlex",
+    "image_file": "images/seiko_srpd55k1.jpg"
+  },
+  {
+    "brand": "Casio",
+    "model": "G-Shock DW-5600E",
+    "model_code": "DW-5600E-1VER",
+    "mechanism": "Quartz (Pil)",
+    "case_diameter_mm": 43,
+    "case_material": "Reçine",
+    "water_resistance_m": 200,
+    "glass_type": "Mineral",
+    "image_file": "images/casio_dw5600e.jpg"
+  },
+  {
+    "brand": "Tissot",
+    "model": "PRX Powermatic 80",
+    "model_code": "T137.407.11.041.00",
+    "mechanism": "Otomatik",
+    "case_diameter_mm": 40,
+    "case_material": "Paslanmaz Çelik",
+    "water_resistance_m": 100,
+    "glass_type": "Safir",
+    "image_file": "images/tissot_prx.jpg"
+  },
+  {
+    "brand": "Orient",
+    "model": "Bambino V2",
+    "model_code": "FAC00009N0",
+    "mechanism": "Otomatik",
+    "case_diameter_mm": 40,
+    "case_material": "Paslanmaz Çelik",
+    "water_resistance_m": 30,
+    "glass_type": "Mineral (Domed)",
+    "image_file": "images/orient_bambino.jpg"
+  },
+  {
+    "brand": "Rolex",
+    "model": "Submariner Date",
+    "model_code": "126610LN",
+    "mechanism": "Otomatik",
+    "case_diameter_mm": 41,
+    "case_material": "Paslanmaz Çelik (904L)",
+    "water_resistance_m": 300,
+    "glass_type": "Safir",
+    "image_file": "images/rolex_submariner.jpg"
+  },
+  {
+    "brand": "Omega",
+    "model": "Speedmaster Moonwatch",
+    "model_code": "310.30.42.50.01.002",
+    "mechanism": "Kurmalı (Manuel)",
+    "case_diameter_mm": 42,
+    "case_material": "Paslanmaz Çelik",
+    "water_resistance_m": 50,
+    "glass_type": "Safir",
+    "image_file": "images/omega_speedmaster.jpg"
+  },
+  {
+    "brand": "Hamilton",
+    "model": "Khaki Field Mechanical",
+    "model_code": "H69439931",
+    "mechanism": "Kurmalı (Manuel)",
+    "case_diameter_mm": 38,
+    "case_material": "Paslanmaz Çelik",
+    "water_resistance_m": 50,
+    "glass_type": "Safir",
+    "image_file": "images/hamilton_khaki.jpg"
+  },
+  {
+    "brand": "Casio",
+    "model": "F-91W",
+    "model_code": "F-91W-1YEF",
+    "mechanism": "Quartz (Pil)",
+    "case_diameter_mm": 33,
+    "case_material": "Reçine",
+    "water_resistance_m": 30,
+    "glass_type": "Akrilik",
+    "image_file": "images/casio_f91w.jpg"
+  },
+  {
+    "brand": "Citizen",
+    "model": "Promaster 'Tsuyosa'",
+    "model_code": "NJ0150-81L",
+    "mechanism": "Otomatik",
+    "case_diameter_mm": 40,
+    "case_material": "Paslanmaz Çelik",
+    "water_resistance_m": 50,
+    "glass_type": "Safir",
+    "image_file": "images/citizen_tsuyosa.jpg"
+  },
+  {
+    "brand": "Tissot",
+    "model": "Seastar 1000",
+    "model_code": "T120.407.11.041.00",
+    "mechanism": "Otomatik",
+    "case_diameter_mm": 43,
+    "case_material": "Paslanmaz Çelik",
+    "water_resistance_m": 300,
+    "glass_type": "Safir",
+    "image_file": "images/tissot_seastar.jpg"
+  }
+]
